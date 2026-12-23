@@ -1,0 +1,20 @@
+# Build & release outputs
+target/
+releases/
+src-tauri/gen/
+
+# Logs & environment
+*.log
+.env
+.env.*
+!.env.example
+.dev.vars
+
+# IDE / OS / AI tools
+.vscode/
+.idea/
+.claude/
+.superpowers/
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,30 @@
+const { invoke } = window.__TAURI__.core;
+const { listen } = window.__TAURI__.event;
+
+export const api = {
+  getState: () => invoke('get_state'),
+  saveSite: (site) => invoke('save_site', { site }),
+  removeSite: (id) => invoke('remove_site', { id }),
+  siteStatus: (id) => invoke('site_status', { id }),
+  detectHosting: (domain) => invoke('detect_hosting', { domain }),
+  publish: (id) => invoke('publish_site', { id }),
+  cancelPublish: (id) => invoke('cancel_publish', { id }),
+  onPublishEvent: (handler) => listen('publish-event', ({ payload }) => handler(payload.siteId, payload.event)),
+  onCloseRequested: (handler) => listen('close-requested', handler),
+  quit: () => invoke('quit'),
+  saveSettings: (settings) => invoke('save_settings', { settings }),
+  setToken: (token) => invoke('set_token', { token }),
+  clearToken: () => invoke('clear_token'),
+  listAccounts: () => invoke('list_accounts'),
+  openSite: (id) => invoke('open_site', { id }),
+  openSiteFolder: (id) => invoke('open_site_folder', { id }),
+  openInCode: (id) => invoke('open_in_code', { id }),
+  openTokenPage: () => invoke('open_token_page'),
+  updateInfo: () => invoke('update_info'),
+  checkUpdate: () => invoke('check_update'),
+  installUpdate: (version) => invoke('install_update', { version }),
+  openUpdatePage: (version) => invoke('open_update_page', { version }),
+  onUpdateProgress: (handler) => listen('update-progress', ({ payload }) => handler(payload)),
+  pickFolder: (title, current) => invoke('pick_folder', { title, current }),
+  changeSiteFolder: (id, folder) => invoke('change_site_folder', { id, folder }),
+};

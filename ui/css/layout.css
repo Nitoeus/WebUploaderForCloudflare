@@ -1,0 +1,39 @@
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-5);
+  box-shadow: var(--shadow);
+  background: var(--surface);
+}
+.brand { display: flex; align-items: center; gap: var(--space-3); }
+.brand img { width: 32px; height: 32px; }
+.brand h1 { font-size: var(--text-lg); font-weight: 650; line-height: 1.2; }
+
+.update { padding: var(--space-5) var(--space-5) 0; }
+.main { flex: 1; min-height: 0; overflow: auto; padding: var(--space-5); }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+  gap: var(--space-4);
+}
+
+.publish {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  max-height: 45%;
+  padding: var(--space-3) var(--space-5);
+  box-shadow: var(--shadow-high);
+  background: var(--surface);
+}
+
+@media (max-width: 640px) {
+  .header, .publish { padding-inline: var(--space-4); }
+  .header { flex-wrap: nowrap; }
+  .update { padding: var(--space-4) var(--space-4) 0; }
+  .main { padding: var(--space-4); }
+  .header .label { display: none; }
+  .header button { min-width: 40px; }
+}

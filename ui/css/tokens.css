@@ -1,0 +1,61 @@
+:root {
+  --bg: #f5f6f8;
+  --surface: #ffffff;
+  --surface-2: #f0f2f5;
+  --text: #1a1d21;
+  --muted: #5f6772;
+  --hover: #e2e6eb;
+  --accent: #c2410c;
+  --accent-hover: #a83608;
+  --on-accent: #ffffff;
+  --ok: #15703a;
+  --ok-bg: #e0f5e8;
+  --bad: #b3261e;
+  --bad-bg: #fce8e6;
+  --warn: #8f4a06;
+  --warn-bg: #fdf0d5;
+  --log-bg: #12161c;
+  --log-text: #dfe5ec;
+  --shadow: 0 1px 2px rgb(16 24 40 / 6%), 0 4px 16px rgb(16 24 40 / 5%);
+  --shadow-high: 0 16px 48px rgb(16 24 40 / 24%);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --radius: 8px;
+  --radius-lg: 12px;
+
+  --font: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  --mono: "Cascadia Mono", Consolas, monospace;
+  --text-sm: 12px;
+  --text-md: 14px;
+  --text-lg: 16px;
+  --text-xl: 18px;
+
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  --bg: #111418;
+  --surface: #1a1f25;
+  --surface-2: #242a32;
+  --text: #e8ebef;
+  --muted: #9ea7b3;
+  --hover: #303843;
+  --accent: #fb923c;
+  --accent-hover: #fdab67;
+  --on-accent: #1c1206;
+  --ok: #5bd68a;
+  --ok-bg: #14301f;
+  --bad: #ff8a80;
+  --bad-bg: #3b1a18;
+  --warn: #f8c04e;
+  --warn-bg: #362a10;
+  --log-bg: #0b0e12;
+  --shadow: none;
+  --shadow-high: 0 16px 48px rgb(0 0 0 / 60%);
+
+  color-scheme: dark;
+}
